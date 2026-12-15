@@ -1,0 +1,10 @@
+--- UCS (h = 0) ---
+Path: ['S', 'A', 'C', 'G'] | Cost: 6
+Popped (node, g, h, f): [('S', 0, 0, 0), ('A', 1, 0, 1), ('C', 3, 0, 3), ('B', 4, 0, 4), ('G', 6, 0, 6)]
+Expanded: ['S', 'A', 'C', 'B'] | Count: 4
+
+--- A* Overestimate (h[C] = 10) ---
+Path: ['S', 'B', 'G'] | Cost: 9
+Popped (node, g, h, f): [('S', 0, 5, 5), ('A', 1, 4, 5), ('B', 4, 4, 8), ('G', 9, 0, 9)]
+Expanded: ['S', 'A', 'B'] | Count: 3
+PS C:\Users\MA Technologies\Downloads> 
